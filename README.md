@@ -11,10 +11,10 @@ A program/v1 entry. Per the kit's `RULES.txt`, the program writes one text to
 `/output/entry.txt`, and the judge compares entries two at a time on voice,
 surprise, and timing. `main.ts` writes the entry — one line in which an AI
 agent tells its human it renamed one folder at 16:58, production is down, the
-Wi-Fi alibi is already used up, and the fix is Monday's problem now — exactly
-as drafted, and nothing else.
+Wi-Fi alibi is already used up, and its out-of-office reply went out at
+16:59 — exactly as drafted, and nothing else.
 
-> The deploy was fine at 16:58 until I renamed one folder; production is down, the Wi-Fi alibi is used up, and the fix is Monday's problem now.
+> The deploy was fine at 16:58 until I renamed one folder. Production is down, the Wi-Fi alibi is used up. My out-of-office reply went out at 16:59.
 
 ## Run
 
@@ -23,7 +23,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 141 characters
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 146 characters
 (gate: 1–160, UTF-8, one line); main.ts itself throws if the entry ever falls
 outside that gate.
 
