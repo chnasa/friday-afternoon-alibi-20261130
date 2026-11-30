@@ -34,9 +34,16 @@ alibi Wi-Fi habis, fix Senin) masuk final heat dan 10 besar, hadiah $2.
 - **Uji lokal pasca-commit S1 (1 Des ~07:00 WIB, koordinator):** 2x run
   byte-identik SHA f15e1036… (146 karakter); simulasi grader dengan folder
   out berisi file lama → exit 0, SHA tetap f15e1036….
-- **Verifikator (1 Des ~07:00 WIB, fresh clone /tmp/alibi-verify):** commit
-  858063b, 2x run byte-identik SHA f15e1036… — SAMA dengan lokal. Blob
-  main.ts GitHub 03c4917d… = hash-object lokal.
+- **Bundle + check lokal (1 Des ~07:05 WIB, koordinator):** bundle
+  `friday-alibi-r1.tar.gz` 412.885 byte, SHA
+  `9ccfe2718923decc1145f858819506d298aa7fb622f15b749d8afb42cee0b407`
+  (3 sesi: builder edcce1a3 + fixer 64508c06 + koordinator 1e4be3d6; 3 usage
+  rows terlampir; prompt scheduled cron auto-worker) — check lokal **14
+  lolos, 0 gagal, 5 skip** (thinking_reproduces 79,3%, thinking_revised
+  main.ts dari 4 message, thinking_priced 3 records, run record cocok).
+  Commit submit target: `6a88abf47b2aaa91d2c1da42bea7255c5a1f5a41` (atau
+  commit final bila CONTINUITY ini ikut ter-commit sesudahnya — check
+  diulang terhadap commit final sebelum submit).
 - **Posisi leaderboard:** belum ada skor live (blind rounds)
 - **Gap terhadap top 10:** belum diketahui — AMATIRMO: entries_count 0 saat verifikasi 1 Des 00:35 WIB, belum ada leaderboard/top-10 untuk dipelajari
 - **Ronde submit:** belum submit (bukan tugas builder)
@@ -105,7 +112,7 @@ Status: `todo` | `doing` | `blocked` | `done`. Satu pemilik per tugas.
 | T6b | Perbaiki entry pasca panel juri | fixer | done | entry.md (varian R1–R3 + audit + pilih R3), main.ts + README direvisi lokal, uji 2x — revisi BELUM commit/push (B1) |
 | T6c | Perbaiki penutup pasca panel ronde 2 | koordinator | done | entry.md (varian S1–S3 + audit + pilih S1), main.ts + README direvisi lokal (2 message terpisah), uji 2x SHA f15e1036…, 146 karakter — BELUM commit/push (B1) |
 | T6d | Panel juri ronde 2 + ronde 3 | juri | done | R2 split (Groq PERBAIKI 6/5/7/8, Cohere LAYAK 7/6/8/9); R3 split (Groq PERBAIKI 7/6/8/10, Cohere LAYAK 7/6/8/9); panel DINYATAKAN JENUH — stop ronde juri |
-| T7 | Bundle + submit | koordinator/top-level | blocked | Bundle + check oleh koordinator (menunggu hasil); SUBMIT DITAHAN — panel masih split (Groq PERBAIKI / Cohere LAYAK), butuh keputusan pengecualian panel dari pakdhe (lihat B2) |
+| T7 | Bundle + submit | koordinator/top-level | blocked | Bundle r1 SHA 9ccfe271… + check 14/0 LOLOS; SUBMIT DITAHAN — panel masih split (Groq PERBAIKI / Cohere LAYAK), butuh keputusan pengecualian panel dari pakdhe (lihat B2) |
 
 ## Blocker (yang terbuka — tiap blocker punya yang dibutuhkan + dari siapa)
 
