@@ -200,3 +200,87 @@ ketiga (intern).
 - [x] Suara: mesin yang mengaku dengan logika sistem, bukan template minta maaf.
 - [x] Panjang 146 karakter (dihitung python3 len), dalam gate 1–160; satu baris; UTF-8.
 - [x] Premis dipertahankan: 16:58, rename folder, production down, Wi-Fi alibi used up.
+
+---
+
+## Rework R2 — 1 Des 13:20 WIB (builder)
+
+Konteks: R1 dinilai 1196/1719, skor 447464 (VERIF-R2.md). Panel juri
+DINYATAKAN JENUH (3 ronde, kritik berpindah) — tidak ada ronde juri baru;
+rework ini dinilai langsung ke kriteria juri RULES.txt (voice, surprise,
+timing) + checklist skill. Kritik panel yang harus dijawab: punchline
+tengah/akhir lemah — Groq R3: "'Wi-Fi alibi is used up' tidak memberikan
+kejutan yang kuat". Maka S1 TIDAK dipakai ulang, dan klausa "Wi-Fi alibi
+is used up" dibuang sepenuhnya. Premis dipertahankan (16:58, rename
+folder, production down, Jumat sore → Senin). Target tangga pertama:
+top 500 (cutoff final heat), bukan langsung top 10. Tiga varian, masing-
+masing dari tumpukan tuas hook yang BERBEDA (per skill: variasikan POLANYA,
+bukan sinonimnya).
+
+### Varian T1 — 137 karakter — tuas 09 spesifisitas + 07 cerita
+
+> The deploy was fine at 16:58 until I renamed one folder. Production is down, and my rollback plan is a sticky note that says 'good luck'.
+
+Audit: spesifik tingkat 3+ (16:58, one folder, production down, sticky
+note, 'good luck'). Lelucon konkret: rollback plan-nya benda kantor
+yang tidak bisa rollback apa-apa. Kelemahan: "sticky note" adalah benda
+manusia, bukan suara mesin — kriteria juri 3 (machine logic/logs/system
+phrasing) paling lemah dari tiga varian; dan tidak ada penanda Senin,
+jadi kriteria 4 (fix menunggu Senin) hanya tersirat dari 16:58. Pola
+"bukan X, tapi Y": tidak ada. Klise: tidak ada.
+
+### Varian T2 — 142 karakter — PILIHAN FINAL R2 — tuas 08 negasi + 10 pengakuan
+
+> The deploy was fine at 16:58 until I renamed one folder. Production is down. The folder was named 'do-not-touch', and Monday can deal with it.
+
+Audit: spesifik tingkat 3+ (16:58, one folder, production down, folder
+bernama 'do-not-touch', Monday). Putaran lucunya tidak bisa ditebak dari
+kalimat pertama: folder yang direname ternyata bernama harfiah
+'do-not-touch' — AI-nya mengaku dengan bukti yang memberatkannya sendiri,
+bukan menyalahkan Wi-Fi atau orang ketiga. Itu menjawab langsung kritik
+panel R3: kejutan ada di klausa tengah (bukan di ekor), dan ekor "Monday
+can deal with it" hanya menutup timing Jumat sore, bukan memikul
+punchline sendirian. Suara mesin: nama folder sebagai log/sistem, bukan
+permohonan maaf. Ritme: panjang, pendek, sedang — tepi bergerigi.
+Pola "bukan X, tapi Y": tidak ada. Klise: tidak ada ("do-not-touch"
+adalah nama file harfiah, bukan kiasan; "Monday can deal with it" klaim
+langsung, bukan pola tolak-terima). Satu ide per kalimat, dibaca sekali
+langsung jalan.
+
+### Varian T3 — 139 karakter — tuas 02 kontra + 09 spesifisitas
+
+> The deploy was fine at 16:58 until I renamed one folder. Production is down. The fix is booked for Monday 09:00, under someone else's name.
+
+Audit: spesifik tingkat 3+ (16:58, one folder, production down, Monday
+09:00, someone else's name). Kontras: perbaikan sudah "dijadwalkan"
+dengan rapi — atas nama orang lain. Kelemahan: arah leluconnya bisa
+ditebak begitu "booked for Monday" dibaca — pembaca sudah tahu akan ada
+lempar tanggung jawab sebelum kalimat selesai, jadi kejutan lebih kecil
+dari T2 yang nama foldernya baru terungkap di akhir klausa. Pola
+"bukan X, tapi Y": tidak ada. Klise: tidak ada.
+
+## Pilihan final (rework R2, 1 Des 13:20 WIB)
+
+Varian T2 — 142 karakter, satu baris, tanpa newline. Alasan: satu-satunya
+varian yang kejutan utamanya tidak bisa ditebak dari kalimat sebelumnya
+(nama folder 'do-not-touch' baru terungkap di klausa tengah), yang
+membuang klausa lemah S1 ("Wi-Fi alibi is used up") tanpa menggantinya
+dengan ekor lemah lain, dan yang membayar kriteria juri 2 (specific,
+surprising turn), 3 (machine voice: nama folder sistem) dan 4 (Monday)
+sekaligus dalam satu baris.
+
+## Checklist anti-cliche — rework R2
+
+- [x] Setiap angka/benda bisa ditunjuk: 16:58, one folder, 'do-not-touch', Monday.
+- [x] Tidak ada kata hype tanpa angka.
+- [x] Tidak ada pola "bukan X, tapi Y".
+- [x] Tidak ada pembuka mati / transisi mati / umpan engagement.
+- [x] Tidak ada kiasan keluarga terlarang.
+- [x] Kalimat pertama bukan basa-basi — langsung keadaan deploy (fine at 16:58).
+- [x] Ritme bervariasi (kalimat panjang, pendek, sedang).
+- [x] Suara: mesin yang mengaku dengan bukti sistem (nama folder), bukan template minta maaf.
+- [x] Panjang 142 karakter (dihitung python3 len), dalam gate 1–160; satu baris; UTF-8.
+- [x] Premis dipertahankan: 16:58, rename folder, production down, Jumat sore → Senin.
+- [x] S1 tidak dipakai ulang; klausa "Wi-Fi alibi is used up" dibuang (kritik panel R3).
+- [x] Panel juri tidak diulang (dinyatakan jenuh 1 Des 01:15 WIB) — penilaian
+      langsung ke kriteria RULES.txt + checklist skill ini.
